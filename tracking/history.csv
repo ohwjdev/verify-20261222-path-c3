@@ -19,3 +19,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-22T14:17:54.833Z,P0005,,297915765,claim_encoding,rejected,already_locked,campaign.claimTask,1,"{""task_id"":""P0005""}",18
 2026-12-22T14:39:41.507Z,P0005,,297915765,submit_encoding,accepted,,campaign.submitEncodingAlignment,1,"{""task_id"":""P0005"",""pins"":0}",19
 2026-12-22T14:40:43.500Z,P0005,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0005"",""subtask_id"":""S0001""}",20
+2026-12-22T14:42:02.574Z,P0005,S0001,297915765,review_edit,accepted,,campaign.reviewEdit,1,"{""task_id"":""P0005"",""subtask_id"":""S0001""}",21
