@@ -28,3 +28,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-23T13:34:36.173Z,P0002,,297915765,release_encoding,accepted,,campaign.abandon,1,"{""task_id"":""P0002"",""subtask_id"":""""}",27
 2026-12-23T15:31:44.283Z,P0005,,297915765,reap,released,encoding,,,,
 2026-12-23T15:31:44.283Z,P0002,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0002""}",28
+2026-12-23T15:38:22.966Z,P0002,,297915765,release_encoding,accepted,,campaign.abandon,1,"{""task_id"":""P0002"",""subtask_id"":""""}",29
