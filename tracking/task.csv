@@ -9,8 +9,10 @@ P0007,,sources/piece-01/score.mei,repeats,,,P0003
 P0007,S0001,sources/piece-01/score.mei,repeats,,,
 P0008,,sources/piece-01/score.mei,scoredef,,,P0003
 P0008,S0001,sources/piece-01/score.mei,scoredef,,,
-T0001,,sources/piece-01/score.mei,segment-mdiv-1,,,P0007 P0008
-T0001,S0001,sources/piece-01/score.mei,segment-mdiv-1,,,
+T0002,,sources/piece-01/score.mei,segment-section-1-1,,,P0007 P0008
+T0002,S0001,sources/piece-01/score.mei,segment-section-1-1,,,
+T0003,,sources/piece-01/score.mei,segment-section-1-2,,,P0007 P0008
+T0003,S0001,sources/piece-01/score.mei,segment-section-1-2,,,
 P0004,,sources/piece-02/score.mei,measure-zones,,,
 P0004,S0001,sources/piece-02/score.mei,measure-zones,,,
 P0005,,sources/piece-02/score.mei,encoding-align,,,P0004

@@ -71,12 +71,20 @@
                <p xml:id="p-4">Align the uploaded encoding (P0002): measures 1–8 from the encoding, 2 encoding measures dropped</p>
             </changeDesc>
          </change>
-         <change n="5" isodate="2026-12-24">
+         <change xml:id="change-5" n="5" isodate="2026-12-24">
+            <respStmt xml:id="respStmt-6">
+               <persName xml:id="persName-6" auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc xml:id="changeDesc-5">
+               <p xml:id="p-5">Set the segmentation (P0003)</p>
+            </changeDesc>
+         </change>
+         <change n="6" isodate="2026-12-24">
             <respStmt>
                <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
             <changeDesc>
-               <p>Set the segmentation (P0003)</p>
+               <p>Corrected during review: Set the segmentation (P0003)</p>
             </changeDesc>
          </change>
       </revisionDesc>
@@ -214,7 +222,7 @@
                      </staffGrp>
                   </staffGrp>
                </scoreDef>
-               <section xml:id="section-1">
+               <section xml:id="section-1-1" n="1">
                   <pb xml:id="pb-1" n="1" facs="#surface-1"/>
                   <measure xml:id="measure-1" n="1" facs="#zone-1-1">
                      <staff xml:id="s8bskfc" n="1" resp="#app-uploaded-encoding">
@@ -882,6 +890,8 @@
                      <slur xml:id="sjzz45z" curvedir="below" endid="#nyeeg1l" startid="#n148r2m" />
                      <slur xml:id="s4skbif" curvedir="above" endid="#n2g3kh5" startid="#n59sbc9" />
                   </measure>
+               </section>
+               <section xml:id="section-1-2" n="2" label="B">
                   <measure xml:id="measure-5" n="5" facs="#zone-1-5">
                      <staff xml:id="s3limsm" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="l6cs726" n="1">
