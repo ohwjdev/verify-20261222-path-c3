@@ -1,4 +1,4 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
 668d4120,P0005,S0001,fail,,,,297915765,2026-12-22T14:42:02.574Z,,,Test: assign the passage by hand.,
 33b45048,P0002,S0001,fail,,,,297915765,2026-12-23T13:24:41.339Z,true,,Test: measure 3 holds the wrong file measure.,
-3eabd1e7,P0003,S0001,fail,1,5,5,297915765,2026-12-24T15:40:58.617Z,,,"verify 20261224: a section ""B"" starts at measure 5, please add it",
+3eabd1e7,P0003,S0001,fail,1,5,5,297915765,2026-12-24T15:40:58.617Z,true,,"verify 20261224: a section ""B"" starts at measure 5, please add it",
