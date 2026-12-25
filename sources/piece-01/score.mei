@@ -87,6 +87,14 @@
                <p>Corrected during review: Set the segmentation (P0003)</p>
             </changeDesc>
          </change>
+         <change n="7" isodate="2026-12-25">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the repeats and endings (P0007)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -224,7 +232,7 @@
                </scoreDef>
                <section xml:id="section-1-1" n="1">
                   <pb xml:id="pb-1" n="1" facs="#surface-1"/>
-                  <measure xml:id="measure-1" n="1" facs="#zone-1-1">
+                  <measure xml:id="measure-1" n="1" left="rptstart" facs="#zone-1-1">
                      <staff xml:id="s8bskfc" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="lqccvx9" n="1">
                            <note xml:id="nmmlbu9" accid.ges="s" dur="4" oct="5" pname="f" stem.dir="down" artic="stacc"/>
@@ -734,7 +742,7 @@
                      <slur xml:id="ssd9vhu1" endid="#n52scg2" staff="3" startid="#navltyt" />
                      <slur xml:id="sr34hmn2" endid="#ntardsa" staff="2" startid="#ncfen5t" />
                   </measure>
-                  <measure xml:id="measure-4" n="4" facs="#zone-1-4">
+                  <measure xml:id="measure-4" n="4" facs="#zone-1-4" right="dbl">
                      <staff xml:id="sa8d3s9" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="lhhm2ag" n="1">
                            <note xml:id="n2zti3u" dur="4" oct="5" pname="g" stem.dir="down" artic="stacc"/>
@@ -889,502 +897,507 @@
                      </staff>
                      <slur xml:id="sjzz45z" curvedir="below" endid="#nyeeg1l" startid="#n148r2m" />
                      <slur xml:id="s4skbif" curvedir="above" endid="#n2g3kh5" startid="#n59sbc9" />
+                     <repeatMark xml:id="repeatMark-4-1" func="segno" staff="1" tstamp="0" place="above"/>
                   </measure>
                </section>
                <section xml:id="section-1-2" n="2" label="B">
-                  <measure xml:id="measure-5" n="5" facs="#zone-1-5">
-                     <staff xml:id="s3limsm" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="l6cs726" n="1">
-                           <note xml:id="nbsxy4d" dur="4" oct="5" pname="g" stem.dir="down" artic="stacc"/>
-                           <rest xml:id="rtkh0fr" dur="4" />
-                           <note xml:id="nqhev69" dur="4" oct="5" pname="a" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sueisnj" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="lmt1jzt" n="1">
-                           <rest xml:id="ro3eqfn" dur="4" />
-                           <rest xml:id="r6g3tth" dur="4" />
-                           <note xml:id="n5hu3gx" dur="4" oct="5" pname="a" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="svsubc1" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="lyuwwzd" n="1">
-                           <note xml:id="ny8f0bd" accid.ges="s" dur="4" oct="5" pname="c" stem.dir="down" />
-                           <rest xml:id="rcd5znq" dur="4" />
-                           <rest xml:id="rujvf2m" dur="4" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sbnb3u1" n="4" resp="#app-uploaded-encoding">
-                        <layer xml:id="lby23bi" n="1">
-                           <note xml:id="nz5b0a" dur="4" oct="4" pname="g" stem.dir="up" artic="stacc"/>
-                           <rest xml:id="r4awxhs" dur="4" />
-                           <note xml:id="nwm1dya" dur="4" oct="4" pname="a" stem.dir="up" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sevvsti" n="5" resp="#app-uploaded-encoding">
-                        <layer xml:id="lbxqnsg" n="1">
-                           <note xml:id="nncp0bo" dur="4" oct="4" pname="g" stem.dir="up" />
-                           <note xml:id="nc6vaw2" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="up" />
-                           <note xml:id="n6bntpp" dur="4" oct="4" pname="a" stem.dir="up" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sapd8dc" n="6" resp="#app-uploaded-encoding">
-                        <layer xml:id="l7046qu" n="1">
-                           <note xml:id="ntv0it7" dur="4" oct="3" pname="g" stem.dir="down" artic="stacc"/>
-                           <rest xml:id="r3kwrpv" dur="4" />
-                           <note xml:id="n8hkg6u" dur="4" oct="3" pname="a" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sa0u773" n="7" resp="#app-uploaded-encoding">
-                        <layer xml:id="lpypd9f" n="1">
-                           <note xml:id="ngxkfsl" dur="4" oct="5" pname="d" stem.dir="up" artic="stacc"/>
-                           <rest xml:id="rkviux5" dur="4" />
-                           <note xml:id="nrxud4s" dur="4" oct="5" pname="e" stem.dir="up" artic="stacc"/>
-                        </layer>
-                        <layer xml:id="lbbu18k" n="2">
-                           <rest xml:id="rnodgat" dur="4" />
-                           <note xml:id="nelfgh1" dur="4" oct="4" pname="e" stem.dir="down" />
-                           <note xml:id="nsmp14o" dur="4" oct="4" pname="e" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="s833zti" n="8" resp="#app-uploaded-encoding">
-                        <layer xml:id="l3ta0lv" n="1">
-                           <rest xml:id="rj39wna" dur="4" />
-                           <chord xml:id="ckq71k2" dur="4" stem.dir="up">
-                              <note xml:id="nmwql6j" oct="4" pname="d" />
-                              <note xml:id="n2v8js4" accid="s" oct="4" pname="g" />
-                           </chord>
-                           <chord xml:id="cdmbldu" dur="4" stem.dir="up">
-                              <note xml:id="n1u5d07" oct="4" pname="d" />
-                              <note xml:id="nwafbjf" accid.ges="s" oct="4" pname="g" />
-                           </chord>
-                        </layer>
-                     </staff>
-                     <staff xml:id="st4szkr" n="9" resp="#app-uploaded-encoding">
-                        <layer xml:id="l7n7mn" n="1">
-                           <note xml:id="nrlrzoc" dur="4" oct="4" pname="d" stem.dir="up" artic="stacc"/>
-                           <rest xml:id="rhe1wj0" dur="4" oloc="4" ploc="b" />
-                           <note xml:id="nvqa2ui" dur="4" oct="4" pname="e" stem.dir="up" artic="stacc"/>
-                        </layer>
-                        <layer xml:id="lpfjl74" n="2">
-                           <note xml:id="nnbzcgo" accid="s" dur="4" oct="3" pname="g" stem.dir="down" />
-                           <rest xml:id="re7th5c" dur="4" oloc="3" ploc="g" />
-                           <rest xml:id="r8jpqgg" dur="4" oloc="3" ploc="g" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sgx0h7q" n="10" resp="#app-uploaded-encoding">
-                        <layer xml:id="ll3i5my" n="1">
-                           <rest xml:id="r4sg7gh" dur="4" />
-                           <rest xml:id="r2m0ryq" dur="4" />
-                           <note xml:id="nz51vea" dur="4" oct="3" pname="a" stem.dir="down" artic="stacc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="snk8tv4" n="11" resp="#app-uploaded-encoding">
-                        <layer xml:id="l96oc9g" n="1">
-                           <note xml:id="nyg98kf" dur="4" oct="2" pname="a" stem.dir="up" />
-                           <rest xml:id="rbx7ftp" dur="4" />
-                           <rest xml:id="rnf6y1y" dur="4" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sxipwqh" n="12" resp="#app-uploaded-encoding">
-                        <layer xml:id="lybz5cf" n="1">
-                           <rest xml:id="ray30h2" dur="4" />
-                           <rest xml:id="r5nuuc3" dur="4" />
-                           <note xml:id="nooi7r8" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
-                           <note xml:id="n7zdlda" dur="4" stem.dir="up" artic="stacc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sdo0as0" n="13" resp="#app-uploaded-encoding">
-                        <layer xml:id="lt3u5mx" n="1">
-                           <mRest xml:id="mr8z3n0" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sqnjcv9" n="14" resp="#app-uploaded-encoding">
-                        <layer xml:id="lzb2b03" n="5">
-                           <mRest xml:id="mtkw8xb" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sin0bw4" n="15" resp="#app-uploaded-encoding">
-                        <layer xml:id="lc1rxry" n="1">
-                           <beam xml:id="b9w1gk1">
-                              <note xml:id="nybz9mh" dur="8" oct="4" pname="g" stem.dir="down" />
-                              <note xml:id="n19qc9w" dur="8" oct="4" pname="a" stem.dir="down" />
-                              <note xml:id="ntn850k" dur="8" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="naq53nh" dur="8" oct="4" pname="a" stem.dir="down" />
-                              <note xml:id="na7z9ih" dur="8" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="nkygd7a" dur="8" oct="4" pname="a" stem.dir="down" />
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="s68xvxw" n="16" resp="#app-uploaded-encoding">
-                        <layer xml:id="l5d39um" n="1">
-                           <rest xml:id="rz25ume" dur="4" />
-                           <chord xml:id="cl99qn5" dur="4" stem.dir="up">
-                              <note xml:id="nz8xi95" oct="3" pname="a" />
-                              <note xml:id="npfgxvi" oct="4" pname="g" />
-                           </chord>
-                           <chord xml:id="cvw04ac" dur="4" stem.dir="up">
-                              <note xml:id="nukqx0t" oct="3" pname="a" />
-                              <note xml:id="noig5uu" oct="4" pname="g" />
-                           </chord>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sjq0kja" n="17" resp="#app-uploaded-encoding">
-                        <layer xml:id="lb2tccs" n="1">
-                           <rest xml:id="rgi6eg9" dur="4" />
-                           <note xml:id="n1z43tc" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
-                           <note xml:id="nw4hlm1" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="s2ej10r" n="18" resp="#app-uploaded-encoding">
-                        <layer xml:id="lrlr0c0" n="1">
-                           <note xml:id="ni9tl84" dur="4" oct="3" pname="g" stem.dir="down" artic="stacc"/>
-                           <rest xml:id="r773yc0" dur="4" />
-                           <note xml:id="nettn7" dur="4" oct="3" pname="a" stem.dir="down"></note>
-                        </layer>
-                     </staff>
-                     <staff xml:id="se9hzw9" n="19" resp="#app-uploaded-encoding">
-                        <layer xml:id="ls316aq" n="1">
-                           <note xml:id="n5wqqi2" dur="4" oct="2" pname="a" stem.dir="up" />
-                           <rest xml:id="rijifno" dur="4" />
-                           <rest xml:id="r4o5sbz" dur="4" />
-                        </layer>
-                     </staff>
-                     <slur xml:id="s44ua29" curvedir="above" endid="#nkfa8ob" startid="#nqhev69" />
-                     <slur xml:id="s85p0tb" curvedir="above" endid="#nau21pk" startid="#n5hu3gx" />
-                     <slur xml:id="smfbnjh" curvedir="above" endid="#n3d7kkz" startid="#nwm1dya" />
-                     <slur xml:id="sxx6gqf" curvedir="below" endid="#n6bntpp" startid="#nncp0bo" />
-                     <slur xml:id="sv52rqc" curvedir="above" endid="#nrxumtm" startid="#n8hkg6u" />
-                     <slur xml:id="s6334s3" curvedir="above" endid="#nkygd7a" startid="#nybz9mh" />
-                     <slur xml:id="s41cvba" curvedir="above" endid="#n6gjeet" startid="#nettn7" />
-                  </measure>
-                  <measure xml:id="measure-6" n="6" facs="#zone-1-6">
-                     <staff xml:id="svo8ni7" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="lawrkkr" n="1">
-                           <note xml:id="nkfa8ob" accid.ges="s" dots="1" dur="2" oct="6" pname="f" stem.dir="down" artic="acc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="svspi79" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="lb1i0yh" n="1">
-                           <note xml:id="nau21pk" accid.ges="s" dots="1" dur="2" oct="6" pname="f" stem.dir="down" artic="acc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sookemm" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="lsg3n5u" n="1">
-                           <note xml:id="nx5h0ch" accid.ges="s" dots="1" dur="2" oct="5" pname="f" stem.dir="down" artic="acc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sf7d8yw" n="4" resp="#app-uploaded-encoding">
-                        <layer xml:id="li5quy4" n="1">
-                           <note xml:id="n3d7kkz" accid.ges="s" dots="1" dur="2" oct="5" pname="f" stem.dir="down" artic="acc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="svg2r75" n="5" resp="#app-uploaded-encoding">
-                        <layer xml:id="lw7wpex" n="1">
-                           <note xml:id="n7yrbs9" dur="4" oct="4" pname="g" stem.dir="up" />
-                           <note xml:id="n8zs87r" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="up" />
-                           <note xml:id="no5469d" dur="4" oct="4" pname="a" stem.dir="up" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sgv5m0a" n="6" resp="#app-uploaded-encoding">
-                        <layer xml:id="l7ylg8a" n="1">
-                           <note xml:id="nrxumtm" accid.ges="s" dots="1" dur="2" oct="4" pname="f" stem.dir="down" artic="acc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sg0gvss" n="7" resp="#app-uploaded-encoding">
-                        <layer xml:id="l80a6d9" n="1">
-                           <rest xml:id="rv3nn2a" dur="4" />
-                           <chord xml:id="cmvgalg" dur="4" stem.dir="up">
-                              <note xml:id="ner40r2" oct="4" pname="d" />
-                              <note xml:id="n62a97z" accid="s" oct="4" pname="g" />
-                           </chord>
-                           <chord xml:id="c894913" dur="4" stem.dir="up">
-                              <note xml:id="nswo1yo" oct="4" pname="d" />
-                              <note xml:id="n9eobaf" accid.ges="s" oct="4" pname="g" />
-                           </chord>
-                        </layer>
-                     </staff>
-                     <staff xml:id="so6jdhb" n="8" resp="#app-uploaded-encoding">
-                        <layer xml:id="la4p93d" n="1">
-                           <rest xml:id="rfolpmz" dur="4" />
-                           <chord xml:id="celzaw8" dur="4" stem.dir="up">
-                              <note xml:id="nl6xixu" oct="4" pname="d" />
-                              <note xml:id="npgmbqy" oct="4" pname="e" />
-                           </chord>
-                           <chord xml:id="c2s4lj6" dur="4" stem.dir="up">
-                              <note xml:id="n118ohr" oct="4" pname="d" />
-                              <note xml:id="n6squfr" oct="4" pname="e" />
-                           </chord>
-                        </layer>
-                     </staff>
-                     <staff xml:id="siumu3h" n="9" resp="#app-uploaded-encoding">
-                        <layer xml:id="ldfdhkz" n="1">
-                           <note xml:id="nao673i" dur="4" oct="4" pname="d" stem.dir="up" artic="stacc"/>
-                           <rest xml:id="r7k22ij" dur="4" oloc="4" ploc="b" />
-                           <note xml:id="nucjo0t" dur="4" oct="4" pname="e" stem.dir="up" artic="stacc"/>
-                        </layer>
-                        <layer xml:id="lhw5888" n="2">
-                           <note xml:id="n72xsqn" accid="s" dur="4" oct="3" pname="g" stem.dir="down" />
-                           <rest xml:id="rwwrg9" dur="4" oloc="3" ploc="g" />
-                           <rest xml:id="rl8jp0c" dur="4" oloc="3" ploc="g" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sal1man" n="10" resp="#app-uploaded-encoding">
-                        <layer xml:id="ldfijev" n="1">
-                           <note xml:id="nqizjkj" dur="4" oct="3" pname="g" stem.dir="down" artic="stacc"/>
-                           <rest xml:id="rulz4s1" dur="4" />
-                           <note xml:id="nx01yuy" dur="4" oct="3" pname="a" stem.dir="down" artic="stacc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sfbci2e" n="11" resp="#app-uploaded-encoding">
-                        <layer xml:id="lsqb2ju" n="1">
-                           <note xml:id="n4gcvig" dur="4" oct="2" pname="a" stem.dir="up" />
-                           <rest xml:id="rs8tu09" dur="4" />
-                           <rest xml:id="rju9eg8" dur="4" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sw26w63" n="12" resp="#app-uploaded-encoding">
-                        <layer xml:id="lkxqxby" n="1">
-                           <note xml:id="nec52kb1" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
-                           <note xml:id="nv7o9ds" dur="4" stem.dir="up" artic="stacc"/>
-                           <rest xml:id="rkdjzcg" dur="4" />
-                           <note xml:id="n2vh5xo1" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
-                           <note xml:id="np9u8bz" dur="4" stem.dir="up" artic="stacc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sd9y9v6" n="13" resp="#app-uploaded-encoding">
-                        <layer xml:id="lzbqjjs" n="1">
-                           <mRest xml:id="mm3c7g6" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="skvwmvk" n="14" resp="#app-uploaded-encoding">
-                        <layer xml:id="lcg0ld6" n="5">
-                           <mRest xml:id="m77bxet" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sj3tsbb" n="15" resp="#app-uploaded-encoding">
-                        <layer xml:id="lnrtjh2" n="1">
-                           <beam xml:id="bankuhv">
-                              <note xml:id="np9honn" dur="8" oct="4" pname="g" stem.dir="down" />
-                              <note xml:id="ncrcaad" dur="8" oct="4" pname="a" stem.dir="down" />
-                              <note xml:id="ng6juco" dur="8" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="nkm1jz1" dur="8" oct="4" pname="a" stem.dir="down" />
-                              <note xml:id="nvmkk46" dur="8" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="nqrgdm5" dur="8" oct="4" pname="a" stem.dir="down" />
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sal80ze" n="16" resp="#app-uploaded-encoding">
-                        <layer xml:id="lb5fddk" n="1">
-                           <rest xml:id="r479jib" dur="4" />
-                           <chord xml:id="cqr9d7g" dur="4" stem.dir="up">
-                              <note xml:id="nlnept5" oct="3" pname="a" />
-                              <note xml:id="nlkve9s" oct="4" pname="g" />
-                           </chord>
-                           <chord xml:id="cva565f" dur="4" stem.dir="up">
-                              <note xml:id="ni0gtjm" oct="3" pname="a" />
-                              <note xml:id="n2grwnq" oct="4" pname="g" />
-                           </chord>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sbcp4fm" n="17" resp="#app-uploaded-encoding">
-                        <layer xml:id="ln8qt3t" n="1">
-                           <rest xml:id="rrrxq1r" dur="4" />
-                           <note xml:id="nbqvo5" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
-                           <note xml:id="nuj3kbj" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sep5amx" n="18" resp="#app-uploaded-encoding">
-                        <layer xml:id="lwhahf2" n="1">
-                           <note xml:id="n6gjeet" accid.ges="s" dots="1" dur="2" oct="4" pname="f" stem.dir="down" artic="acc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sdone0k" n="19" resp="#app-uploaded-encoding">
-                        <layer xml:id="lioee0b" n="1">
-                           <note xml:id="nedjc2b" dur="4" oct="3" pname="a" stem.dir="down" />
-                           <rest xml:id="retrp78" dur="4" />
-                           <rest xml:id="rylw5co" dur="4" />
-                        </layer>
-                     </staff>
-                     <tie xml:id="ts43wn3" endid="#nrxyyoi" startid="#nkfa8ob" />
-                     <tie xml:id="takz3no" endid="#nv9z7ci" startid="#nau21pk" />
-                     <tie xml:id="thh7fe0" endid="#nsnh1wu" startid="#nx5h0ch" />
-                     <tie xml:id="tpj9d3x" endid="#nmn43o0" startid="#n3d7kkz" />
-                     <slur xml:id="skzai5g" curvedir="below" endid="#no5469d" startid="#n7yrbs9" />
-                     <tie xml:id="txmf5bv" endid="#nzg7xoi" startid="#nrxumtm" />
-                     <slur xml:id="sw95mku" curvedir="above" endid="#nqrgdm5" startid="#np9honn" />
-                     <tie xml:id="tio68of" endid="#nldziwu" startid="#n6gjeet" />
-                  </measure>
-                  <measure xml:id="measure-7" n="7" facs="#zone-1-7">
-                     <staff xml:id="s868mtn" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="ly2hvy5" n="1">
-                           <note xml:id="nrxyyoi" accid.ges="s" dur="4" oct="6" pname="f" stem.dir="down" />
-                           <note xml:id="ne507st" dur="4" oct="6" pname="e" stem.dir="down" />
-                           <note xml:id="nol2bty" dur="4" oct="5" pname="a" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="seefo1j" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="l183zhh" n="1">
-                           <note xml:id="nv9z7ci" accid.ges="s" dur="4" oct="6" pname="f" stem.dir="down" />
-                           <note xml:id="nl1ij3v" dur="4" oct="6" pname="e" stem.dir="down" />
-                           <note xml:id="n7shs3d" dur="4" oct="5" pname="a" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sjo6sje" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="l1whjer" n="1">
-                           <note xml:id="nsnh1wu" accid.ges="s" dur="4" oct="5" pname="f" stem.dir="down" />
-                           <note xml:id="ntgz0nw" dur="4" oct="5" pname="e" stem.dir="down" />
-                           <note xml:id="narfko9" dur="4" oct="4" pname="a" stem.dir="up" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="su9x8av" n="4" resp="#app-uploaded-encoding">
-                        <layer xml:id="ld3cycl" n="1">
-                           <note xml:id="nmn43o0" accid.ges="s" dur="4" oct="5" pname="f" stem.dir="down" />
-                           <note xml:id="nqi80ea" dur="4" oct="5" pname="e" stem.dir="down" />
-                           <note xml:id="nri130p" dur="4" oct="4" pname="a" stem.dir="up" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="spjxkp1" n="5" resp="#app-uploaded-encoding">
-                        <layer xml:id="l90p2t" n="1">
-                           <note xml:id="nngs12t" dur="4" oct="4" pname="g" stem.dir="up" />
-                           <note xml:id="n8jmvza" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="up" />
-                           <note xml:id="nz5eo2v" dur="4" oct="4" pname="a" stem.dir="up" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sz6adkz" n="6" resp="#app-uploaded-encoding">
-                        <layer xml:id="lhib8li" n="1">
-                           <note xml:id="nzg7xoi" accid.ges="s" dur="4" oct="4" pname="f" stem.dir="down" />
-                           <note xml:id="n1uq47c" dur="4" oct="4" pname="e" stem.dir="down" />
-                           <note xml:id="n2l6y9g" dur="4" oct="3" pname="a" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="srvb957" n="7" resp="#app-uploaded-encoding">
-                        <layer xml:id="l4ucejd" n="1">
-                           <rest xml:id="raf8p1j" dur="4" />
-                           <chord xml:id="czbae8q" dur="4" stem.dir="up">
-                              <note xml:id="npwdu7c" oct="4" pname="d" />
-                              <note xml:id="nje0o89" accid="s" oct="4" pname="g" />
-                           </chord>
-                           <chord xml:id="c98vohc" dur="4" stem.dir="up">
-                              <note xml:id="nqgjcwv" oct="4" pname="d" />
-                              <note xml:id="nlkszl9" accid.ges="s" oct="4" pname="g" />
-                           </chord>
-                        </layer>
-                     </staff>
-                     <staff xml:id="si53t2m" n="8" resp="#app-uploaded-encoding">
-                        <layer xml:id="lnjoza8" n="1">
-                           <rest xml:id="r4d14de" dur="4" />
-                           <chord xml:id="c5ej0w5" dur="4" stem.dir="up">
-                              <note xml:id="njz77sx" oct="4" pname="d" />
-                              <note xml:id="n3fu02d" oct="4" pname="e" />
-                           </chord>
-                           <chord xml:id="cruydnt" dur="4" stem.dir="up">
-                              <note xml:id="njzrqdr" oct="4" pname="d" />
-                              <note xml:id="nwmncst" oct="4" pname="e" />
-                           </chord>
-                        </layer>
-                     </staff>
-                     <staff xml:id="sxu2dsq" n="9" resp="#app-uploaded-encoding">
-                        <layer xml:id="lkfia2j" n="1">
-                           <note xml:id="n4929mx" dur="4" oct="4" pname="d" stem.dir="up" artic="stacc"/>
-                           <rest xml:id="rc9i3xt" dur="4" oloc="4" ploc="b" />
-                           <note xml:id="nldlszy" dur="4" oct="4" pname="e" stem.dir="up" artic="stacc"/>
-                        </layer>
-                        <layer xml:id="luhh7h6" n="2">
-                           <note xml:id="n6873qt" accid="s" dur="4" oct="3" pname="g" stem.dir="down" />
-                           <rest xml:id="rnn0mdr" dur="4" oloc="3" ploc="g" />
-                           <rest xml:id="rm57zib" dur="4" oloc="3" ploc="g" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="soi8slc" n="10" resp="#app-uploaded-encoding">
-                        <layer xml:id="ltdpei1" n="1">
-                           <note xml:id="nx5gjx" dur="4" oct="3" pname="g" stem.dir="down" artic="stacc"/>
-                           <rest xml:id="rvpy21j" dur="4" />
-                           <note xml:id="nho0mlt" dur="4" oct="3" pname="a" stem.dir="down" artic="stacc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="siydt" n="11" resp="#app-uploaded-encoding">
-                        <layer xml:id="lo0usfn" n="1">
-                           <note xml:id="n568qcl" dur="4" oct="2" pname="a" stem.dir="up" />
-                           <rest xml:id="rv1cm78" dur="4" />
-                           <rest xml:id="ryz09ko" dur="4" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="s8gr2oi" n="12" resp="#app-uploaded-encoding">
-                        <layer xml:id="l2ccj3i" n="1">
-                           <note xml:id="nl4u2gx1" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
-                           <note xml:id="ncuxk4v" dur="4" stem.dir="up" artic="stacc"/>
-                           <rest xml:id="ry2hzeg" dur="4" />
-                           <note xml:id="nokwhfu2" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
-                           <note xml:id="nsj31sf" dur="4" stem.dir="up" artic="stacc"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="s301aqd" n="13" resp="#app-uploaded-encoding">
-                        <layer xml:id="lmmmn3" n="1">
-                           <mRest xml:id="mxfflc2" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sjgp2lp" n="14" resp="#app-uploaded-encoding">
-                        <layer xml:id="leexz2z" n="5">
-                           <mRest xml:id="meti56n" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sdw6lar" n="15" resp="#app-uploaded-encoding">
-                        <layer xml:id="ljsire1" n="1">
-                           <beam xml:id="bhordsl">
-                              <note xml:id="nkdd1t4" dur="8" oct="4" pname="g" stem.dir="down" />
-                              <note xml:id="nsxr67z" dur="8" oct="4" pname="a" stem.dir="down" />
-                              <note xml:id="nser5a1" dur="8" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="n2968v9" dur="8" oct="4" pname="a" stem.dir="down" />
-                              <note xml:id="n5tc245" dur="8" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="nsyu3st" dur="8" oct="4" pname="a" stem.dir="down" />
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="syjsitv" n="16" resp="#app-uploaded-encoding">
-                        <layer xml:id="lxvghso" n="1">
-                           <rest xml:id="rxyqylh" dur="4" />
-                           <chord xml:id="c19dfhb" dur="4" stem.dir="up">
-                              <note xml:id="nlmq4ku" oct="3" pname="a" />
-                              <note xml:id="nerka3s" oct="4" pname="g" />
-                           </chord>
-                           <chord xml:id="c1cfdm9" dur="4" stem.dir="up">
-                              <note xml:id="n6oifpn" oct="3" pname="a" />
-                              <note xml:id="ngnu4n3" oct="4" pname="g" />
-                           </chord>
-                        </layer>
-                     </staff>
-                     <staff xml:id="s1rw6ts" n="17" resp="#app-uploaded-encoding">
-                        <layer xml:id="l2oj71x" n="1">
-                           <rest xml:id="rze47df" dur="4" />
-                           <note xml:id="ngzn5c7" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
-                           <note xml:id="njfvosw" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="spkmn9x" n="18" resp="#app-uploaded-encoding">
-                        <layer xml:id="lqi2av9" n="1">
-                           <note xml:id="nldziwu" accid.ges="s" dur="4" oct="4" pname="f" stem.dir="down" />
-                           <note xml:id="ni84h3t" dur="4" oct="4" pname="e" stem.dir="down" />
-                           <note xml:id="naisbj9" dur="4" oct="3" pname="a" stem.dir="down" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="sm251a9" n="19" resp="#app-uploaded-encoding">
-                        <layer xml:id="lye5t3x" n="1">
-                           <note xml:id="nx0u2i6" dur="4" oct="2" pname="a" stem.dir="up" />
-                           <rest xml:id="ru00nz2" dur="4" />
-                           <rest xml:id="rmrsfrs" dur="4" />
-                        </layer>
-                     </staff>
-                     <slur xml:id="sv35ki4" curvedir="below" endid="#nz5eo2v" startid="#nngs12t" />
-                     <slur xml:id="schc2in" curvedir="above" endid="#nsyu3st" startid="#nkdd1t4" />
-                     <slur xml:id="syliybg" curvedir="above" endid="#naisbj9" startid="#ni84h3t" />
-                     <slur xml:id="so665ko2" endid="#nol2bty" staff="1" startid="#ne507st" />
-                     <slur xml:id="su2rb4l1" endid="#n7shs3d" staff="2" startid="#nl1ij3v" />
-                     <slur xml:id="sv5b9bz1" endid="#narfko9" staff="3" startid="#ntgz0nw" />
-                     <slur xml:id="su04pmh" endid="#nri130p" staff="4" startid="#nqi80ea" />
-                     <slur xml:id="s3m1ija" endid="#n2l6y9g" staff="6" startid="#n1uq47c" />
-                  </measure>
-                  <measure xml:id="measure-8" n="8" facs="#zone-1-8">
+                  <ending xml:id="section-1-2-ending-1" n="1" label="1.">
+                     <measure xml:id="measure-5" n="5" facs="#zone-1-5">
+                        <staff xml:id="s3limsm" n="1" resp="#app-uploaded-encoding">
+                           <layer xml:id="l6cs726" n="1">
+                              <note xml:id="nbsxy4d" dur="4" oct="5" pname="g" stem.dir="down" artic="stacc"/>
+                              <rest xml:id="rtkh0fr" dur="4" />
+                              <note xml:id="nqhev69" dur="4" oct="5" pname="a" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sueisnj" n="2" resp="#app-uploaded-encoding">
+                           <layer xml:id="lmt1jzt" n="1">
+                              <rest xml:id="ro3eqfn" dur="4" />
+                              <rest xml:id="r6g3tth" dur="4" />
+                              <note xml:id="n5hu3gx" dur="4" oct="5" pname="a" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="svsubc1" n="3" resp="#app-uploaded-encoding">
+                           <layer xml:id="lyuwwzd" n="1">
+                              <note xml:id="ny8f0bd" accid.ges="s" dur="4" oct="5" pname="c" stem.dir="down" />
+                              <rest xml:id="rcd5znq" dur="4" />
+                              <rest xml:id="rujvf2m" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sbnb3u1" n="4" resp="#app-uploaded-encoding">
+                           <layer xml:id="lby23bi" n="1">
+                              <note xml:id="nz5b0a" dur="4" oct="4" pname="g" stem.dir="up" artic="stacc"/>
+                              <rest xml:id="r4awxhs" dur="4" />
+                              <note xml:id="nwm1dya" dur="4" oct="4" pname="a" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sevvsti" n="5" resp="#app-uploaded-encoding">
+                           <layer xml:id="lbxqnsg" n="1">
+                              <note xml:id="nncp0bo" dur="4" oct="4" pname="g" stem.dir="up" />
+                              <note xml:id="nc6vaw2" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="up" />
+                              <note xml:id="n6bntpp" dur="4" oct="4" pname="a" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sapd8dc" n="6" resp="#app-uploaded-encoding">
+                           <layer xml:id="l7046qu" n="1">
+                              <note xml:id="ntv0it7" dur="4" oct="3" pname="g" stem.dir="down" artic="stacc"/>
+                              <rest xml:id="r3kwrpv" dur="4" />
+                              <note xml:id="n8hkg6u" dur="4" oct="3" pname="a" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sa0u773" n="7" resp="#app-uploaded-encoding">
+                           <layer xml:id="lpypd9f" n="1">
+                              <note xml:id="ngxkfsl" dur="4" oct="5" pname="d" stem.dir="up" artic="stacc"/>
+                              <rest xml:id="rkviux5" dur="4" />
+                              <note xml:id="nrxud4s" dur="4" oct="5" pname="e" stem.dir="up" artic="stacc"/>
+                           </layer>
+                           <layer xml:id="lbbu18k" n="2">
+                              <rest xml:id="rnodgat" dur="4" />
+                              <note xml:id="nelfgh1" dur="4" oct="4" pname="e" stem.dir="down" />
+                              <note xml:id="nsmp14o" dur="4" oct="4" pname="e" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s833zti" n="8" resp="#app-uploaded-encoding">
+                           <layer xml:id="l3ta0lv" n="1">
+                              <rest xml:id="rj39wna" dur="4" />
+                              <chord xml:id="ckq71k2" dur="4" stem.dir="up">
+                                 <note xml:id="nmwql6j" oct="4" pname="d" />
+                                 <note xml:id="n2v8js4" accid="s" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="cdmbldu" dur="4" stem.dir="up">
+                                 <note xml:id="n1u5d07" oct="4" pname="d" />
+                                 <note xml:id="nwafbjf" accid.ges="s" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="st4szkr" n="9" resp="#app-uploaded-encoding">
+                           <layer xml:id="l7n7mn" n="1">
+                              <note xml:id="nrlrzoc" dur="4" oct="4" pname="d" stem.dir="up" artic="stacc"/>
+                              <rest xml:id="rhe1wj0" dur="4" oloc="4" ploc="b" />
+                              <note xml:id="nvqa2ui" dur="4" oct="4" pname="e" stem.dir="up" artic="stacc"/>
+                           </layer>
+                           <layer xml:id="lpfjl74" n="2">
+                              <note xml:id="nnbzcgo" accid="s" dur="4" oct="3" pname="g" stem.dir="down" />
+                              <rest xml:id="re7th5c" dur="4" oloc="3" ploc="g" />
+                              <rest xml:id="r8jpqgg" dur="4" oloc="3" ploc="g" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sgx0h7q" n="10" resp="#app-uploaded-encoding">
+                           <layer xml:id="ll3i5my" n="1">
+                              <rest xml:id="r4sg7gh" dur="4" />
+                              <rest xml:id="r2m0ryq" dur="4" />
+                              <note xml:id="nz51vea" dur="4" oct="3" pname="a" stem.dir="down" artic="stacc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="snk8tv4" n="11" resp="#app-uploaded-encoding">
+                           <layer xml:id="l96oc9g" n="1">
+                              <note xml:id="nyg98kf" dur="4" oct="2" pname="a" stem.dir="up" />
+                              <rest xml:id="rbx7ftp" dur="4" />
+                              <rest xml:id="rnf6y1y" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sxipwqh" n="12" resp="#app-uploaded-encoding">
+                           <layer xml:id="lybz5cf" n="1">
+                              <rest xml:id="ray30h2" dur="4" />
+                              <rest xml:id="r5nuuc3" dur="4" />
+                              <note xml:id="nooi7r8" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                              <note xml:id="n7zdlda" dur="4" stem.dir="up" artic="stacc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sdo0as0" n="13" resp="#app-uploaded-encoding">
+                           <layer xml:id="lt3u5mx" n="1">
+                              <mRest xml:id="mr8z3n0" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sqnjcv9" n="14" resp="#app-uploaded-encoding">
+                           <layer xml:id="lzb2b03" n="5">
+                              <mRest xml:id="mtkw8xb" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sin0bw4" n="15" resp="#app-uploaded-encoding">
+                           <layer xml:id="lc1rxry" n="1">
+                              <beam xml:id="b9w1gk1">
+                                 <note xml:id="nybz9mh" dur="8" oct="4" pname="g" stem.dir="down" />
+                                 <note xml:id="n19qc9w" dur="8" oct="4" pname="a" stem.dir="down" />
+                                 <note xml:id="ntn850k" dur="8" oct="5" pname="a" stem.dir="down" />
+                                 <note xml:id="naq53nh" dur="8" oct="4" pname="a" stem.dir="down" />
+                                 <note xml:id="na7z9ih" dur="8" oct="5" pname="a" stem.dir="down" />
+                                 <note xml:id="nkygd7a" dur="8" oct="4" pname="a" stem.dir="down" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="s68xvxw" n="16" resp="#app-uploaded-encoding">
+                           <layer xml:id="l5d39um" n="1">
+                              <rest xml:id="rz25ume" dur="4" />
+                              <chord xml:id="cl99qn5" dur="4" stem.dir="up">
+                                 <note xml:id="nz8xi95" oct="3" pname="a" />
+                                 <note xml:id="npfgxvi" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="cvw04ac" dur="4" stem.dir="up">
+                                 <note xml:id="nukqx0t" oct="3" pname="a" />
+                                 <note xml:id="noig5uu" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sjq0kja" n="17" resp="#app-uploaded-encoding">
+                           <layer xml:id="lb2tccs" n="1">
+                              <rest xml:id="rgi6eg9" dur="4" />
+                              <note xml:id="n1z43tc" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
+                              <note xml:id="nw4hlm1" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s2ej10r" n="18" resp="#app-uploaded-encoding">
+                           <layer xml:id="lrlr0c0" n="1">
+                              <note xml:id="ni9tl84" dur="4" oct="3" pname="g" stem.dir="down" artic="stacc"/>
+                              <rest xml:id="r773yc0" dur="4" />
+                              <note xml:id="nettn7" dur="4" oct="3" pname="a" stem.dir="down"></note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="se9hzw9" n="19" resp="#app-uploaded-encoding">
+                           <layer xml:id="ls316aq" n="1">
+                              <note xml:id="n5wqqi2" dur="4" oct="2" pname="a" stem.dir="up" />
+                              <rest xml:id="rijifno" dur="4" />
+                              <rest xml:id="r4o5sbz" dur="4" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="s44ua29" curvedir="above" endid="#nkfa8ob" startid="#nqhev69" />
+                        <slur xml:id="s85p0tb" curvedir="above" endid="#nau21pk" startid="#n5hu3gx" />
+                        <slur xml:id="smfbnjh" curvedir="above" endid="#n3d7kkz" startid="#nwm1dya" />
+                        <slur xml:id="sxx6gqf" curvedir="below" endid="#n6bntpp" startid="#nncp0bo" />
+                        <slur xml:id="sv52rqc" curvedir="above" endid="#nrxumtm" startid="#n8hkg6u" />
+                        <slur xml:id="s6334s3" curvedir="above" endid="#nkygd7a" startid="#nybz9mh" />
+                        <slur xml:id="s41cvba" curvedir="above" endid="#n6gjeet" startid="#nettn7" />
+                     </measure>
+                     <measure xml:id="measure-6" n="6" right="rptend" facs="#zone-1-6">
+                        <staff xml:id="svo8ni7" n="1" resp="#app-uploaded-encoding">
+                           <layer xml:id="lawrkkr" n="1">
+                              <note xml:id="nkfa8ob" accid.ges="s" dots="1" dur="2" oct="6" pname="f" stem.dir="down" artic="acc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="svspi79" n="2" resp="#app-uploaded-encoding">
+                           <layer xml:id="lb1i0yh" n="1">
+                              <note xml:id="nau21pk" accid.ges="s" dots="1" dur="2" oct="6" pname="f" stem.dir="down" artic="acc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sookemm" n="3" resp="#app-uploaded-encoding">
+                           <layer xml:id="lsg3n5u" n="1">
+                              <note xml:id="nx5h0ch" accid.ges="s" dots="1" dur="2" oct="5" pname="f" stem.dir="down" artic="acc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sf7d8yw" n="4" resp="#app-uploaded-encoding">
+                           <layer xml:id="li5quy4" n="1">
+                              <note xml:id="n3d7kkz" accid.ges="s" dots="1" dur="2" oct="5" pname="f" stem.dir="down" artic="acc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="svg2r75" n="5" resp="#app-uploaded-encoding">
+                           <layer xml:id="lw7wpex" n="1">
+                              <note xml:id="n7yrbs9" dur="4" oct="4" pname="g" stem.dir="up" />
+                              <note xml:id="n8zs87r" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="up" />
+                              <note xml:id="no5469d" dur="4" oct="4" pname="a" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sgv5m0a" n="6" resp="#app-uploaded-encoding">
+                           <layer xml:id="l7ylg8a" n="1">
+                              <note xml:id="nrxumtm" accid.ges="s" dots="1" dur="2" oct="4" pname="f" stem.dir="down" artic="acc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sg0gvss" n="7" resp="#app-uploaded-encoding">
+                           <layer xml:id="l80a6d9" n="1">
+                              <rest xml:id="rv3nn2a" dur="4" />
+                              <chord xml:id="cmvgalg" dur="4" stem.dir="up">
+                                 <note xml:id="ner40r2" oct="4" pname="d" />
+                                 <note xml:id="n62a97z" accid="s" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="c894913" dur="4" stem.dir="up">
+                                 <note xml:id="nswo1yo" oct="4" pname="d" />
+                                 <note xml:id="n9eobaf" accid.ges="s" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="so6jdhb" n="8" resp="#app-uploaded-encoding">
+                           <layer xml:id="la4p93d" n="1">
+                              <rest xml:id="rfolpmz" dur="4" />
+                              <chord xml:id="celzaw8" dur="4" stem.dir="up">
+                                 <note xml:id="nl6xixu" oct="4" pname="d" />
+                                 <note xml:id="npgmbqy" oct="4" pname="e" />
+                              </chord>
+                              <chord xml:id="c2s4lj6" dur="4" stem.dir="up">
+                                 <note xml:id="n118ohr" oct="4" pname="d" />
+                                 <note xml:id="n6squfr" oct="4" pname="e" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="siumu3h" n="9" resp="#app-uploaded-encoding">
+                           <layer xml:id="ldfdhkz" n="1">
+                              <note xml:id="nao673i" dur="4" oct="4" pname="d" stem.dir="up" artic="stacc"/>
+                              <rest xml:id="r7k22ij" dur="4" oloc="4" ploc="b" />
+                              <note xml:id="nucjo0t" dur="4" oct="4" pname="e" stem.dir="up" artic="stacc"/>
+                           </layer>
+                           <layer xml:id="lhw5888" n="2">
+                              <note xml:id="n72xsqn" accid="s" dur="4" oct="3" pname="g" stem.dir="down" />
+                              <rest xml:id="rwwrg9" dur="4" oloc="3" ploc="g" />
+                              <rest xml:id="rl8jp0c" dur="4" oloc="3" ploc="g" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sal1man" n="10" resp="#app-uploaded-encoding">
+                           <layer xml:id="ldfijev" n="1">
+                              <note xml:id="nqizjkj" dur="4" oct="3" pname="g" stem.dir="down" artic="stacc"/>
+                              <rest xml:id="rulz4s1" dur="4" />
+                              <note xml:id="nx01yuy" dur="4" oct="3" pname="a" stem.dir="down" artic="stacc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sfbci2e" n="11" resp="#app-uploaded-encoding">
+                           <layer xml:id="lsqb2ju" n="1">
+                              <note xml:id="n4gcvig" dur="4" oct="2" pname="a" stem.dir="up" />
+                              <rest xml:id="rs8tu09" dur="4" />
+                              <rest xml:id="rju9eg8" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sw26w63" n="12" resp="#app-uploaded-encoding">
+                           <layer xml:id="lkxqxby" n="1">
+                              <note xml:id="nec52kb1" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                              <note xml:id="nv7o9ds" dur="4" stem.dir="up" artic="stacc"/>
+                              <rest xml:id="rkdjzcg" dur="4" />
+                              <note xml:id="n2vh5xo1" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                              <note xml:id="np9u8bz" dur="4" stem.dir="up" artic="stacc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sd9y9v6" n="13" resp="#app-uploaded-encoding">
+                           <layer xml:id="lzbqjjs" n="1">
+                              <mRest xml:id="mm3c7g6" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="skvwmvk" n="14" resp="#app-uploaded-encoding">
+                           <layer xml:id="lcg0ld6" n="5">
+                              <mRest xml:id="m77bxet" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sj3tsbb" n="15" resp="#app-uploaded-encoding">
+                           <layer xml:id="lnrtjh2" n="1">
+                              <beam xml:id="bankuhv">
+                                 <note xml:id="np9honn" dur="8" oct="4" pname="g" stem.dir="down" />
+                                 <note xml:id="ncrcaad" dur="8" oct="4" pname="a" stem.dir="down" />
+                                 <note xml:id="ng6juco" dur="8" oct="5" pname="a" stem.dir="down" />
+                                 <note xml:id="nkm1jz1" dur="8" oct="4" pname="a" stem.dir="down" />
+                                 <note xml:id="nvmkk46" dur="8" oct="5" pname="a" stem.dir="down" />
+                                 <note xml:id="nqrgdm5" dur="8" oct="4" pname="a" stem.dir="down" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sal80ze" n="16" resp="#app-uploaded-encoding">
+                           <layer xml:id="lb5fddk" n="1">
+                              <rest xml:id="r479jib" dur="4" />
+                              <chord xml:id="cqr9d7g" dur="4" stem.dir="up">
+                                 <note xml:id="nlnept5" oct="3" pname="a" />
+                                 <note xml:id="nlkve9s" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="cva565f" dur="4" stem.dir="up">
+                                 <note xml:id="ni0gtjm" oct="3" pname="a" />
+                                 <note xml:id="n2grwnq" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sbcp4fm" n="17" resp="#app-uploaded-encoding">
+                           <layer xml:id="ln8qt3t" n="1">
+                              <rest xml:id="rrrxq1r" dur="4" />
+                              <note xml:id="nbqvo5" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
+                              <note xml:id="nuj3kbj" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sep5amx" n="18" resp="#app-uploaded-encoding">
+                           <layer xml:id="lwhahf2" n="1">
+                              <note xml:id="n6gjeet" accid.ges="s" dots="1" dur="2" oct="4" pname="f" stem.dir="down" artic="acc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sdone0k" n="19" resp="#app-uploaded-encoding">
+                           <layer xml:id="lioee0b" n="1">
+                              <note xml:id="nedjc2b" dur="4" oct="3" pname="a" stem.dir="down" />
+                              <rest xml:id="retrp78" dur="4" />
+                              <rest xml:id="rylw5co" dur="4" />
+                           </layer>
+                        </staff>
+                        <tie xml:id="ts43wn3" endid="#nrxyyoi" startid="#nkfa8ob" />
+                        <tie xml:id="takz3no" endid="#nv9z7ci" startid="#nau21pk" />
+                        <tie xml:id="thh7fe0" endid="#nsnh1wu" startid="#nx5h0ch" />
+                        <tie xml:id="tpj9d3x" endid="#nmn43o0" startid="#n3d7kkz" />
+                        <slur xml:id="skzai5g" curvedir="below" endid="#no5469d" startid="#n7yrbs9" />
+                        <tie xml:id="txmf5bv" endid="#nzg7xoi" startid="#nrxumtm" />
+                        <slur xml:id="sw95mku" curvedir="above" endid="#nqrgdm5" startid="#np9honn" />
+                        <tie xml:id="tio68of" endid="#nldziwu" startid="#n6gjeet" />
+                     </measure>
+                  </ending>
+                  <ending xml:id="section-1-2-ending-2" n="2" label="2.">
+                     <measure xml:id="measure-7" n="7" facs="#zone-1-7">
+                        <staff xml:id="s868mtn" n="1" resp="#app-uploaded-encoding">
+                           <layer xml:id="ly2hvy5" n="1">
+                              <note xml:id="nrxyyoi" accid.ges="s" dur="4" oct="6" pname="f" stem.dir="down" />
+                              <note xml:id="ne507st" dur="4" oct="6" pname="e" stem.dir="down" />
+                              <note xml:id="nol2bty" dur="4" oct="5" pname="a" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="seefo1j" n="2" resp="#app-uploaded-encoding">
+                           <layer xml:id="l183zhh" n="1">
+                              <note xml:id="nv9z7ci" accid.ges="s" dur="4" oct="6" pname="f" stem.dir="down" />
+                              <note xml:id="nl1ij3v" dur="4" oct="6" pname="e" stem.dir="down" />
+                              <note xml:id="n7shs3d" dur="4" oct="5" pname="a" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sjo6sje" n="3" resp="#app-uploaded-encoding">
+                           <layer xml:id="l1whjer" n="1">
+                              <note xml:id="nsnh1wu" accid.ges="s" dur="4" oct="5" pname="f" stem.dir="down" />
+                              <note xml:id="ntgz0nw" dur="4" oct="5" pname="e" stem.dir="down" />
+                              <note xml:id="narfko9" dur="4" oct="4" pname="a" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="su9x8av" n="4" resp="#app-uploaded-encoding">
+                           <layer xml:id="ld3cycl" n="1">
+                              <note xml:id="nmn43o0" accid.ges="s" dur="4" oct="5" pname="f" stem.dir="down" />
+                              <note xml:id="nqi80ea" dur="4" oct="5" pname="e" stem.dir="down" />
+                              <note xml:id="nri130p" dur="4" oct="4" pname="a" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="spjxkp1" n="5" resp="#app-uploaded-encoding">
+                           <layer xml:id="l90p2t" n="1">
+                              <note xml:id="nngs12t" dur="4" oct="4" pname="g" stem.dir="up" />
+                              <note xml:id="n8jmvza" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="up" />
+                              <note xml:id="nz5eo2v" dur="4" oct="4" pname="a" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sz6adkz" n="6" resp="#app-uploaded-encoding">
+                           <layer xml:id="lhib8li" n="1">
+                              <note xml:id="nzg7xoi" accid.ges="s" dur="4" oct="4" pname="f" stem.dir="down" />
+                              <note xml:id="n1uq47c" dur="4" oct="4" pname="e" stem.dir="down" />
+                              <note xml:id="n2l6y9g" dur="4" oct="3" pname="a" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="srvb957" n="7" resp="#app-uploaded-encoding">
+                           <layer xml:id="l4ucejd" n="1">
+                              <rest xml:id="raf8p1j" dur="4" />
+                              <chord xml:id="czbae8q" dur="4" stem.dir="up">
+                                 <note xml:id="npwdu7c" oct="4" pname="d" />
+                                 <note xml:id="nje0o89" accid="s" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="c98vohc" dur="4" stem.dir="up">
+                                 <note xml:id="nqgjcwv" oct="4" pname="d" />
+                                 <note xml:id="nlkszl9" accid.ges="s" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="si53t2m" n="8" resp="#app-uploaded-encoding">
+                           <layer xml:id="lnjoza8" n="1">
+                              <rest xml:id="r4d14de" dur="4" />
+                              <chord xml:id="c5ej0w5" dur="4" stem.dir="up">
+                                 <note xml:id="njz77sx" oct="4" pname="d" />
+                                 <note xml:id="n3fu02d" oct="4" pname="e" />
+                              </chord>
+                              <chord xml:id="cruydnt" dur="4" stem.dir="up">
+                                 <note xml:id="njzrqdr" oct="4" pname="d" />
+                                 <note xml:id="nwmncst" oct="4" pname="e" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sxu2dsq" n="9" resp="#app-uploaded-encoding">
+                           <layer xml:id="lkfia2j" n="1">
+                              <note xml:id="n4929mx" dur="4" oct="4" pname="d" stem.dir="up" artic="stacc"/>
+                              <rest xml:id="rc9i3xt" dur="4" oloc="4" ploc="b" />
+                              <note xml:id="nldlszy" dur="4" oct="4" pname="e" stem.dir="up" artic="stacc"/>
+                           </layer>
+                           <layer xml:id="luhh7h6" n="2">
+                              <note xml:id="n6873qt" accid="s" dur="4" oct="3" pname="g" stem.dir="down" />
+                              <rest xml:id="rnn0mdr" dur="4" oloc="3" ploc="g" />
+                              <rest xml:id="rm57zib" dur="4" oloc="3" ploc="g" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="soi8slc" n="10" resp="#app-uploaded-encoding">
+                           <layer xml:id="ltdpei1" n="1">
+                              <note xml:id="nx5gjx" dur="4" oct="3" pname="g" stem.dir="down" artic="stacc"/>
+                              <rest xml:id="rvpy21j" dur="4" />
+                              <note xml:id="nho0mlt" dur="4" oct="3" pname="a" stem.dir="down" artic="stacc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="siydt" n="11" resp="#app-uploaded-encoding">
+                           <layer xml:id="lo0usfn" n="1">
+                              <note xml:id="n568qcl" dur="4" oct="2" pname="a" stem.dir="up" />
+                              <rest xml:id="rv1cm78" dur="4" />
+                              <rest xml:id="ryz09ko" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s8gr2oi" n="12" resp="#app-uploaded-encoding">
+                           <layer xml:id="l2ccj3i" n="1">
+                              <note xml:id="nl4u2gx1" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                              <note xml:id="ncuxk4v" dur="4" stem.dir="up" artic="stacc"/>
+                              <rest xml:id="ry2hzeg" dur="4" />
+                              <note xml:id="nokwhfu2" dur="8" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                              <note xml:id="nsj31sf" dur="4" stem.dir="up" artic="stacc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="s301aqd" n="13" resp="#app-uploaded-encoding">
+                           <layer xml:id="lmmmn3" n="1">
+                              <mRest xml:id="mxfflc2" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sjgp2lp" n="14" resp="#app-uploaded-encoding">
+                           <layer xml:id="leexz2z" n="5">
+                              <mRest xml:id="meti56n" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sdw6lar" n="15" resp="#app-uploaded-encoding">
+                           <layer xml:id="ljsire1" n="1">
+                              <beam xml:id="bhordsl">
+                                 <note xml:id="nkdd1t4" dur="8" oct="4" pname="g" stem.dir="down" />
+                                 <note xml:id="nsxr67z" dur="8" oct="4" pname="a" stem.dir="down" />
+                                 <note xml:id="nser5a1" dur="8" oct="5" pname="a" stem.dir="down" />
+                                 <note xml:id="n2968v9" dur="8" oct="4" pname="a" stem.dir="down" />
+                                 <note xml:id="n5tc245" dur="8" oct="5" pname="a" stem.dir="down" />
+                                 <note xml:id="nsyu3st" dur="8" oct="4" pname="a" stem.dir="down" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <staff xml:id="syjsitv" n="16" resp="#app-uploaded-encoding">
+                           <layer xml:id="lxvghso" n="1">
+                              <rest xml:id="rxyqylh" dur="4" />
+                              <chord xml:id="c19dfhb" dur="4" stem.dir="up">
+                                 <note xml:id="nlmq4ku" oct="3" pname="a" />
+                                 <note xml:id="nerka3s" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="c1cfdm9" dur="4" stem.dir="up">
+                                 <note xml:id="n6oifpn" oct="3" pname="a" />
+                                 <note xml:id="ngnu4n3" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="s1rw6ts" n="17" resp="#app-uploaded-encoding">
+                           <layer xml:id="l2oj71x" n="1">
+                              <rest xml:id="rze47df" dur="4" />
+                              <note xml:id="ngzn5c7" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
+                              <note xml:id="njfvosw" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="spkmn9x" n="18" resp="#app-uploaded-encoding">
+                           <layer xml:id="lqi2av9" n="1">
+                              <note xml:id="nldziwu" accid.ges="s" dur="4" oct="4" pname="f" stem.dir="down" />
+                              <note xml:id="ni84h3t" dur="4" oct="4" pname="e" stem.dir="down" />
+                              <note xml:id="naisbj9" dur="4" oct="3" pname="a" stem.dir="down" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="sm251a9" n="19" resp="#app-uploaded-encoding">
+                           <layer xml:id="lye5t3x" n="1">
+                              <note xml:id="nx0u2i6" dur="4" oct="2" pname="a" stem.dir="up" />
+                              <rest xml:id="ru00nz2" dur="4" />
+                              <rest xml:id="rmrsfrs" dur="4" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="sv35ki4" curvedir="below" endid="#nz5eo2v" startid="#nngs12t" />
+                        <slur xml:id="schc2in" curvedir="above" endid="#nsyu3st" startid="#nkdd1t4" />
+                        <slur xml:id="syliybg" curvedir="above" endid="#naisbj9" startid="#ni84h3t" />
+                        <slur xml:id="so665ko2" endid="#nol2bty" staff="1" startid="#ne507st" />
+                        <slur xml:id="su2rb4l1" endid="#n7shs3d" staff="2" startid="#nl1ij3v" />
+                        <slur xml:id="sv5b9bz1" endid="#narfko9" staff="3" startid="#ntgz0nw" />
+                        <slur xml:id="su04pmh" endid="#nri130p" staff="4" startid="#nqi80ea" />
+                        <slur xml:id="s3m1ija" endid="#n2l6y9g" staff="6" startid="#n1uq47c" />
+                     </measure>
+                  </ending>
+                  <measure xml:id="measure-8" n="8" facs="#zone-1-8" right="end">
                      <staff xml:id="sov588h" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="lctgbp7" n="1">
                            <note xml:id="ncw6qw4" dur="4" oct="6" pname="d" stem.dir="down" />
@@ -1537,6 +1550,7 @@
                      <hairpin xml:id="hgj7g30" form="cres" place="below" staff="18" tstamp="1.000000" tstamp2="0m+6.5000" vgrp="3" />
                      <slur xml:id="slur-0000000304220459" endid="#n3kjtz2" startid="#nbg0nu7" />
                      <slur xml:id="slur-0000000756784727" endid="#nhawpk5" startid="#nxd30qw" />
+                     <repeatMark xml:id="repeatMark-8-1" func="fine" staff="1" tstamp="4" place="above">Fine</repeatMark>
                   </measure>
                </section>
             </score>
